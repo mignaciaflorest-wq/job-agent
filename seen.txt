@@ -2314,3 +2314,11 @@ greenhouse:stripe:8421387
 greenhouse:stripe:8421452
 greenhouse:stripe:8420599
 greenhouse:stripe:8364864
+greenhouse:stripe:8421102
+greenhouse:stripe:8404140
+greenhouse:stripe:8429801
+lever:spotify:b86e68a0-cf4a-4ec9-8667-eb3a44e2ed06
+lever:spotify:58b9221c-f938-4c9c-b462-0c3bb5d0f1a4
+lever:spotify:2e14b737-4949-464f-85fe-424b15bc9b32
+ashby:notion:a0d54166-33c2-48aa-ba2e-06a18bb212ad
+ashby:notion:81706c75-51b2-462b-ac20-910e9c322d44
