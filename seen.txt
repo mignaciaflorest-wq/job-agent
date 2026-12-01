@@ -2329,3 +2329,13 @@ greenhouse:stripe:8415849
 greenhouse:stripe:8386606
 greenhouse:stripe:8329721
 greenhouse:stripe:7600792
+greenhouse:pinterest:8219728
+greenhouse:pinterest:8386360
+greenhouse:pinterest:8357828
+greenhouse:pinterest:8274387
+lever:spotify:0bbac931-32eb-4ceb-9477-41f1e8d8b01d
+lever:spotify:e06c4730-59e6-42d0-997c-1c51d863d33b
+ashby:notion:7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd
+ashby:notion:6652bc71-72fc-4ad0-80d2-b3391ea98072
+ashby:notion:c2492e50-496c-41b1-8b41-77100f826c26
+ashby:notion:d7679f6b-c58b-40e6-8a0c-18f47808f7e7
