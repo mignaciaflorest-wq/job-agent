@@ -2339,3 +2339,15 @@ ashby:notion:7d6d4e82-2b5f-4501-aeb4-e208e76a9ffd
 ashby:notion:6652bc71-72fc-4ad0-80d2-b3391ea98072
 ashby:notion:c2492e50-496c-41b1-8b41-77100f826c26
 ashby:notion:d7679f6b-c58b-40e6-8a0c-18f47808f7e7
+greenhouse:airbnb:8330153
+greenhouse:airbnb:8431597
+greenhouse:airbnb:8360382
+greenhouse:airbnb:8432986
+greenhouse:airbnb:8431393
+greenhouse:airbnb:8431335
+greenhouse:airbnb:8431720
+greenhouse:stripe:8420283
+greenhouse:stripe:8422270
+greenhouse:stripe:8415328
+greenhouse:instacart:7272599
+greenhouse:duolingo:8967441002
