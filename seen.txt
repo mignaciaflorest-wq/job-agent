@@ -2351,3 +2351,16 @@ greenhouse:stripe:8422270
 greenhouse:stripe:8415328
 greenhouse:instacart:7272599
 greenhouse:duolingo:8967441002
+greenhouse:airbnb:8431495
+greenhouse:stripe:8435342
+greenhouse:stripe:8432344
+greenhouse:stripe:8411219
+greenhouse:instacart:8415368
+greenhouse:figma:6274158004
+greenhouse:figma:6266099004
+greenhouse:figma:6266096004
+greenhouse:figma:6266114004
+lever:spotify:b6214bce-71f6-4368-b4eb-055ff3742e86
+lever:spotify:57ef7cdf-f2de-4d23-94cb-d2693b690040
+ashby:notion:3173dcda-294d-4174-a740-fd3a19f83e1f
+ashby:notion:91f1c46f-c6f3-4b3d-877a-16067ac0487f
