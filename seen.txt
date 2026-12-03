@@ -2384,3 +2384,8 @@ greenhouse:duolingo:8962987002
 greenhouse:figma:6238506004
 lever:spotify:7a7d9689-6e59-4d5b-890d-38a6b95a3ee0
 lever:spotify:99bb307d-40e7-4559-ab85-a7fbe6c9093f
+greenhouse:airbnb:8442350
+greenhouse:stripe:8435332
+greenhouse:stripe:8430966
+greenhouse:duolingo:8969846002
+greenhouse:duolingo:8970778002
