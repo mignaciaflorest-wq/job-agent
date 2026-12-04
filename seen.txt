@@ -2417,3 +2417,5 @@ lever:spotify:e0861d42-5d26-4d5a-a946-e69bbaa3bb7d
 lever:spotify:ae1009f2-ac77-47ea-90c0-e2f88b2019b2
 ashby:notion:17338911-9313-4146-90f5-abd9fa5a17b0
 ashby:notion:1bee97c0-721a-43a0-8e76-5b6a28b4ab90
+greenhouse:airbnb:8444243
+greenhouse:airbnb:8444340
