@@ -2444,3 +2444,4 @@ greenhouse:instacart:8448620
 ashby:notion:1c58623e-73f8-43c7-a342-1475c2eab7af
 greenhouse:pinterest:8450284
 greenhouse:pinterest:8450299
+greenhouse:stripe:8441541
