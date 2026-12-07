@@ -2445,3 +2445,6 @@ ashby:notion:1c58623e-73f8-43c7-a342-1475c2eab7af
 greenhouse:pinterest:8450284
 greenhouse:pinterest:8450299
 greenhouse:stripe:8441541
+greenhouse:stripe:8444693
+greenhouse:figma:6270797004
+ashby:notion:76a87acc-4773-4dac-be09-72e140962089
