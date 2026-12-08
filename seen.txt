@@ -2474,3 +2474,8 @@ ashby:notion:6cc63b00-3a79-4f34-ae85-7b7283ecbf1d
 greenhouse:stripe:8397983
 greenhouse:stripe:8257502
 greenhouse:stripe:8397979
+greenhouse:airbnb:8440594
+greenhouse:figma:6280479004
+greenhouse:figma:6280481004
+greenhouse:figma:6280278004
+greenhouse:pinterest:8456541
