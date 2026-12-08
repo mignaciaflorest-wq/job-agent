@@ -2471,3 +2471,6 @@ greenhouse:pinterest:7494656
 greenhouse:pinterest:8443043
 lever:spotify:ca16c516-c646-4024-a8fd-f1c897ec13ad
 ashby:notion:6cc63b00-3a79-4f34-ae85-7b7283ecbf1d
+greenhouse:stripe:8397983
+greenhouse:stripe:8257502
+greenhouse:stripe:8397979
