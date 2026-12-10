@@ -2542,3 +2542,8 @@ greenhouse:stripe:8352145
 greenhouse:stripe:8447255
 greenhouse:stripe:8447243
 greenhouse:stripe:8458010
+greenhouse:airbnb:8463862
+greenhouse:airbnb:8463922
+greenhouse:stripe:8110261
+greenhouse:stripe:8413289
+greenhouse:duolingo:8981476002
