@@ -2565,3 +2565,12 @@ ashby:notion:9f585733-0e7a-439a-86ee-3a5901e09046
 ashby:notion:05e1df5d-7488-4770-a4a9-4d6eb3f1ef83
 greenhouse:airbnb:7998356
 greenhouse:stripe:8441873
+greenhouse:airbnb:8476108
+greenhouse:airbnb:8469738
+greenhouse:stripe:8284983
+greenhouse:stripe:8475690
+greenhouse:stripe:8465131
+greenhouse:stripe:8469541
+greenhouse:stripe:8477185
+greenhouse:stripe:8474306
+greenhouse:pinterest:8400917
