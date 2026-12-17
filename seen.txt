@@ -2688,3 +2688,12 @@ greenhouse:stripe:8485545
 greenhouse:stripe:8486347
 greenhouse:duolingo:8990927002
 greenhouse:duolingo:8990736002
+greenhouse:airbnb:8495429
+greenhouse:airbnb:8495284
+greenhouse:airbnb:8495472
+greenhouse:airbnb:8477985
+greenhouse:stripe:8499408
+greenhouse:instacart:8499296
+greenhouse:instacart:8499294
+greenhouse:pinterest:8474621
+greenhouse:pinterest:5572858
