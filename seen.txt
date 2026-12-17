@@ -2678,3 +2678,8 @@ greenhouse:stripe:8419947
 greenhouse:airbnb:8493919
 greenhouse:stripe:8477960
 greenhouse:stripe:8488861
+greenhouse:airbnb:8498206
+greenhouse:airbnb:8485956
+greenhouse:figma:6281440004
+greenhouse:figma:6293029004
+greenhouse:pinterest:5132899
