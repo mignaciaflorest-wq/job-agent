@@ -2709,3 +2709,9 @@ greenhouse:figma:6295398004
 greenhouse:airbnb:8367604
 greenhouse:airbnb:8367440
 greenhouse:stripe:8102597
+greenhouse:airbnb:8495898
+greenhouse:airbnb:8501288
+greenhouse:stripe:8487886
+greenhouse:stripe:8501360
+greenhouse:duolingo:8992840002
+greenhouse:figma:6298084004
