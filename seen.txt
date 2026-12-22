@@ -2765,3 +2765,4 @@ greenhouse:pinterest:8470510
 greenhouse:pinterest:8474066
 ashby:notion:a944b470-18fc-4f78-985e-b1160d4cb882
 ashby:notion:9707e41b-35f5-4262-8fbc-ea3d0cce715f
+greenhouse:stripe:8505825
