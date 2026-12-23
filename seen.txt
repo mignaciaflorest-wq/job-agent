@@ -2773,3 +2773,5 @@ greenhouse:instacart:8509712
 greenhouse:instacart:8509099
 greenhouse:instacart:8509125
 greenhouse:stripe:8506653
+greenhouse:pinterest:8473816
+greenhouse:pinterest:8499452
