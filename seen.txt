@@ -2781,3 +2781,13 @@ greenhouse:airbnb:8510575
 greenhouse:airbnb:8510957
 greenhouse:stripe:8348606
 greenhouse:pinterest:8505947
+greenhouse:stripe:8404665
+greenhouse:stripe:8501492
+greenhouse:stripe:8470904
+greenhouse:pinterest:8510429
+greenhouse:pinterest:8510415
+greenhouse:pinterest:8510409
+greenhouse:pinterest:8510427
+greenhouse:pinterest:8403647
+greenhouse:pinterest:8510403
+ashby:notion:c95e9307-edfd-4c4d-8020-1b6eef7c1e26
