@@ -2780,3 +2780,4 @@ greenhouse:airbnb:8510573
 greenhouse:airbnb:8510575
 greenhouse:airbnb:8510957
 greenhouse:stripe:8348606
+greenhouse:pinterest:8505947
